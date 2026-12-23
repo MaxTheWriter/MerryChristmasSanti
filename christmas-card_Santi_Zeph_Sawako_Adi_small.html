@@ -7,20 +7,25 @@
          
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap">
    <style>
-/* ===== BACKGROUND IMAGE =====
-   Add your picture on the next line, e.g.  --bg-image:url("background.jpg");
-   (or a data: URI to keep this a single file). Leave it as "none" for the default night-sky gradient. */
+
 :root{--bg-image:none;--bg1:#123524;--bg2:#050f0b;--card:#fbf6ea;--ink:#2b2118;--red:#b3263a;--gold:#e0b856;--green:#1f6b45;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
       
-
       @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#f3ecdc}}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
-body{background:var(--bg-image,none) center/cover no-repeat fixed,linear-gradient(180deg,#000 0%,#0a1f4d 100%);font-family:"Caveat","Bradley Hand","Segoe Print","Comic Sans MS",cursive;color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:70px 20px 150px;overflow-x:hidden}
+body{background:#bcd3e2 url("santi_bg.jpg") center/cover no-repeat;
+     font-family:"Caveat","Bradley Hand","Segoe Print","Comic Sans MS",cursive;
+     color:var(--ink);
+     min-height:100vh;
+     display:flex;
+     align-items:center;
+     justify-content:center;
+     padding:70px 20px 150px;overflow-x:hidden}
+          
 #fx{position:fixed;inset:0;pointer-events:none;z-index:3}
-.sky{position:fixed;inset:0;z-index:0;overflow:hidden}
-.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite}
+          .sky{display:none}
+          .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite}
 
       @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
 .shoot{position:absolute;top:12%;left:-10%;width:90px;height:2px;background:linear-gradient(90deg,transparent,#fff);transform:rotate(25deg);opacity:0;animation:shoot 9s 3s infinite}
